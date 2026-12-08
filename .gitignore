@@ -1,0 +1,4 @@
+*.o
+*.out
+redis-clone/mini_redis
+cpp-bank-client/bank
